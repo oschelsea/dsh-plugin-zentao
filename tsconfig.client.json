@@ -1,0 +1,44 @@
+{
+  // 浏览器侧脚本：dsh 只加载一个文件，也不能 import 本地模块。
+  // 各文件用同一个 namespace，按下面的顺序合并成 dist/client.js，后面的可以用前面的。
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "none",
+    "moduleResolution": "node10",
+    "moduleDetection": "legacy",
+    "outFile": "dist/client.js",
+    "jsx": "react",
+    "jsxFactory": "MycoZentao.h",
+    "jsxFragmentFactory": "MycoZentao.Fragment",
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "newLine": "lf",
+    "types": []
+  },
+  "files": [
+    "src/client/model.ts",
+    "src/client/icons.ts",
+    "src/client/text-diff.ts",
+    "src/client/weekly.ts",
+    "src/client/runtime.ts",
+    "src/client/search-history.ts",
+    "src/client/styles.ts",
+    "src/client/harness.ts",
+    "src/client/weekly-store.ts",
+    "src/client/store.ts",
+    "src/client/widgets.tsx",
+    "src/client/polish.tsx",
+    "src/client/dialogs.tsx",
+    "src/client/create.tsx",
+    "src/client/detail.tsx",
+    "src/client/summary.tsx",
+    "src/client/page.tsx",
+    "src/client/main.tsx"
+  ]
+}

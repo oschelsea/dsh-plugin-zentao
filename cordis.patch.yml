@@ -1,0 +1,4 @@
+# 禅道集成：宿主工具 + 面板 RPC，客户端半边由 dsh.client 声明装载。
+- insert:
+    - id: myco-zentao
+      name: 'dsh-plugin-zentao'
